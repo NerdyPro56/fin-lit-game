@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://ccpscpwq1o1ig" path="res://assets/temp-player-sprite/FREE_Adventurer 2D Pixel Art/Sprites/RUN/run_right.png" id="8_qvqbm"]
 [ext_resource type="Texture2D" uid="uid://3syj0ho0qheg" path="res://assets/temp-player-sprite/FREE_Adventurer 2D Pixel Art/Sprites/RUN/run_up.png" id="9_vjqd2"]
 [ext_resource type="Texture2D" uid="uid://bp34hlfv3b3dr" path="res://assets/light.png" id="14_a62mi"]
+[ext_resource type="AudioStream" uid="uid://b0ms6uymctdyf" path="res://assets/Minifantasy_Dungeon_SFX/11_human_damage_2.wav" id="15_oprun"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_jgql2"]
 atlas = ExtResource("2_q0ko4")
@@ -830,6 +831,9 @@ disabled = true
 [node name="stronk" type="Timer" parent="." unique_id=75964676]
 wait_time = 0.6
 one_shot = true
+
+[node name="11HumanDamage2" type="AudioStreamPlayer" parent="." unique_id=551496006]
+stream = ExtResource("15_oprun")
 
 [connection signal="timeout" from="attack1time" to="." method="_on_attack_1_time_timeout"]
 [connection signal="timeout" from="startTime" to="." method="_on_start_time_timeout"]

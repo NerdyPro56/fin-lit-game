@@ -153,7 +153,7 @@ func hurt_player(damage_amount, body):
 				var tween = create_tween()
 				tween.tween_property($AnimatedSprite2D, "modulate", Color(1, 0, 0), 0.05)
 				tween.tween_property($AnimatedSprite2D, "modulate", Color(1, 1, 1), 0.1)
-			#hurt_sound.play()
+			$"11HumanDamage2".play()
 			currentHealth -= damage_amount
 			print(currentHealth)
 			stronk.start()

@@ -16,6 +16,7 @@
 [ext_resource type="Texture2D" uid="uid://c1bhby5ojqa14" path="res://assets/0x72_DungeonTilesetII_v1.7/0x72_DungeonTilesetII_v1.7/frames/dwarf_f_idle_anim_f2.png" id="14_lcekh"]
 [ext_resource type="Texture2D" uid="uid://b47d32mlbjpi6" path="res://assets/0x72_DungeonTilesetII_v1.7/0x72_DungeonTilesetII_v1.7/frames/dwarf_f_idle_anim_f3.png" id="15_2xem4"]
 [ext_resource type="PackedScene" uid="uid://bprh3ulm04kk3" path="res://scenes/chest2.tscn" id="16_7nomh"]
+[ext_resource type="AudioStream" uid="uid://eu6pmc6njn00" path="res://assets/soundsforyou-campfire-crackling-fireplace-sound-119594.mp3" id="17_1s4pk"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qus7c"]
 texture = ExtResource("1_sck26")
@@ -980,6 +981,13 @@ scale = Vector2(1.5, 1.5)
 
 [node name="Timer" type="Timer" parent="." unique_id=1176868793]
 one_shot = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=212977735]
+position = Vector2(16, -62)
+stream = ExtResource("17_1s4pk")
+autoplay = true
+max_distance = 959.0
+parameters/looping = true
 
 [connection signal="body_entered" from="Area2D3" to="." method="_on_area_2d_3_body_entered"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
