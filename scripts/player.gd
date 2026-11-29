@@ -28,6 +28,11 @@ func _ready() -> void:
 	maxHealth = Global.health
 	currentHealth = Global.health
 	$startTime.start()
+	if get_tree().current_scene.name == "wilderness":
+		leftLim = -317
+		botLim = 300
+		rightLim = 875
+		topLim = -9999999999
 	if get_tree().current_scene.name == "town":
 		$Camera2D.zoom.x = 3
 		$Camera2D.zoom.y = 3
