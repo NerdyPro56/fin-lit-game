@@ -32,7 +32,7 @@ func _ready() -> void:
 		leftLim = -317
 		botLim = 300
 		rightLim = 875
-		topLim = -9999999999
+		topLim = -949
 	if get_tree().current_scene.name == "town":
 		$Camera2D.zoom.x = 3
 		$Camera2D.zoom.y = 3

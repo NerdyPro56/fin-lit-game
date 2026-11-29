@@ -31,3 +31,5 @@ var damage = 20
 
 var key1 = false
 var key2 = false
+
+var unlocked = false
