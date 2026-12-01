@@ -31,4 +31,22 @@ func _on_area_2d_body_entered2(body: CharacterBody2D) -> void:
 		elif Global.unlocked:
 			pass
 		else:
-			textbox.queue_text("You need a key to unlock this door! Maybe a certain merchant has it...")
+			textbox.queue_text("You need a special key to unlock this door! Maybe a certain merchant has it...")
+
+
+func _on_area_2d_6_body_entered(body: CharacterBody2D) -> void:
+	if body.name == "player":
+		if Global.hasBoat:
+			body.visible = false
+			body.queue_free()
+			$Textbox.visible = false
+			$Sprite2D.visible = true
+			$AnimationPlayer.play("boat")
+			$Timer.start()
+		else:
+			textbox.queue_text("Come back when you have a boat!")
+
+
+func _on_timer_timeout() -> void:
+	print("EWMN")
+	get_tree().change_scene_to_file("res://scenes/final.tscn")

@@ -10,6 +10,7 @@ func _ready() -> void:
 		textbox.queue_text("Oh! Got me a flower to protect against those nasty monsters? Appreciate it!")
 		textbox.queue_text("Oh? This key? You want it? Well you gotta pay for it!")
 		textbox.queue_text("There's no way I would've given it to you for free just cause of a stupid flower!")
+		textbox.queue_text("I admire your determination to save our town though!")
 	else:
 		textbox.queue_text("Welcome back! Whatchu lookin for kid?")
 	

@@ -5,7 +5,7 @@ var money = 100 #100
 var invested = 0
 var boatDebt = 0
 
-var hasBoat = false
+var hasBoat = true
 var hasFruits = false
 var employed = false
 

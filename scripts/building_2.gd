@@ -7,7 +7,7 @@ var cutscene = true
 func _ready() -> void:
 	if Global.bankFirst:
 		Global.bankFirst = false
-		textbox.queue_text("Heya! Back already?")
+		textbox.queue_text("Heya! Back already? Still trying to get rid of those monsters huh?")
 		textbox.queue_text("Got me a little gift as well? How thoughtful!")
 		textbox.queue_text("Let me know if you need to withdraw or deposit any money!")
 		textbox.queue_text("We will offer you a high-yield savings account! Our interest rates are 5%")

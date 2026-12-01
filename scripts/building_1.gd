@@ -6,8 +6,8 @@ var cutscene = true
 func _ready() -> void:
 	if Global.ranchFirst:
 		Global.ranchFirst = false
-		textbox.queue_text("Welcome back!")
-		textbox.queue_text("Oh! You've gotten me a flower for monster protection? Thanks so much!")
+		textbox.queue_text("Welcome back! Oh! You've gotten me a flower for monster protection? Thanks so much!")
+		textbox.queue_text("You're trying to cure the curse of the monsters once and for all? I wish you the best of luck!")
 		textbox.queue_text("Here, take this key! I'm not sure where it leads but surly you'll make good use of it!")
 		textbox.queue_text("This one's on me but if you'd like to loan any transportation or items please let me know!")
 		textbox.queue_text("For the boat, the number listed is the down payment.")

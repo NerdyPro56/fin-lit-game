@@ -11,9 +11,10 @@ const priceIncrease := 20;
 @onready var textbox: CanvasLayer = $"../Textbox"
 var deposit = false
 var withdraw = false
-func _process(delta: float) -> void:
+func _ready() -> void:
 	if ((Global.money + Global.invested) < 0):
 		debt += abs(Global.money + Global.invested)
+func _process(delta: float) -> void:
 	$TestShopUI/amountlabel.text = "Current amount in bank: " + str(Global.invested)
 	$TestShopUI/amountlabel2.text = "Current amount in pocket: " + str(Global.money)
 	$TestShopUI/loanamount.text = "Amount owed: " + str(debt)
