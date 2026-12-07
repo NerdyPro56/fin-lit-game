@@ -15,6 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://3syj0ho0qheg" path="res://assets/temp-player-sprite/FREE_Adventurer 2D Pixel Art/Sprites/RUN/run_up.png" id="9_vjqd2"]
 [ext_resource type="Texture2D" uid="uid://bp34hlfv3b3dr" path="res://assets/light.png" id="14_a62mi"]
 [ext_resource type="AudioStream" uid="uid://b0ms6uymctdyf" path="res://assets/Minifantasy_Dungeon_SFX/11_human_damage_2.wav" id="15_oprun"]
+[ext_resource type="FontFile" uid="uid://cvev2brwlnlrr" path="res://Adventurer.ttf" id="16_a8ls1"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_jgql2"]
 atlas = ExtResource("2_q0ko4")
@@ -771,6 +772,13 @@ size = Vector2(39, 31)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vi6nt"]
 size = Vector2(44, 25.5)
 
+[sub_resource type="LabelSettings" id="LabelSettings_qfm1y"]
+font = ExtResource("16_a8ls1")
+font_size = 48
+font_color = Color(0.9606479, 0.1355392, 0.24583176, 1)
+outline_size = 3
+outline_color = Color(0, 0, 0, 1)
+
 [node name="player" type="CharacterBody2D" unique_id=1711060599]
 script = ExtResource("1_cx51x")
 
@@ -834,6 +842,23 @@ one_shot = true
 
 [node name="11HumanDamage2" type="AudioStreamPlayer" parent="." unique_id=551496006]
 stream = ExtResource("15_oprun")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1916190320]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1396381723]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 29.0
+offset_top = -579.0
+offset_right = 29.0
+offset_bottom = -531.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Health: "
+label_settings = SubResource("LabelSettings_qfm1y")
+vertical_alignment = 2
 
 [connection signal="timeout" from="attack1time" to="." method="_on_attack_1_time_timeout"]
 [connection signal="timeout" from="startTime" to="." method="_on_start_time_timeout"]

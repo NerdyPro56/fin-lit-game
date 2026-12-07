@@ -1,25 +1,34 @@
-[gd_scene load_steps=5 format=3 uid="uid://bhlrknwppw7nd"]
+[gd_scene format=3 uid="uid://bhlrknwppw7nd"]
 
 [ext_resource type="Texture2D" uid="uid://csxrwgbbekef6" path="res://assets/Flowers/Flowers/Flowers_Separated/Flowers_With_Ouline/LilyOUTLINED.png" id="1_v43bi"]
-[ext_resource type="Script" path="res://scripts/flowercollect.gd" id="1_vi2lx"]
+[ext_resource type="Script" uid="uid://cqec2q3qa6n2d" path="res://scripts/flowercollect.gd" id="1_vi2lx"]
 [ext_resource type="Texture2D" uid="uid://bp34hlfv3b3dr" path="res://assets/light.png" id="2_tae6i"]
+[ext_resource type="Texture2D" uid="uid://phyrste06133" path="res://assets/kenney_input-prompts-pixel-16/Tiles/tile_0604.png" id="4_71v6k"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_idbkl"]
 radius = 13.1529
 
-[node name="Area2D" type="Area2D"]
+[node name="Area2D" type="Area2D" unique_id=287707396]
 script = ExtResource("1_vi2lx")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1819656167]
 texture_filter = 1
 texture = ExtResource("1_v43bi")
 
-[node name="PointLight2D" type="PointLight2D" parent="."]
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1367965804]
 scale = Vector2(0.2, 0.2)
-energy = 1.07
+energy = 0.8
 texture = ExtResource("2_tae6i")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=30170351]
 shape = SubResource("CircleShape2D_idbkl")
+
+[node name="Tile0604" type="Sprite2D" parent="." unique_id=2012616190]
+visible = false
+texture_filter = 1
+position = Vector2(0, -36)
+rotation = 3.1415927
+scale = Vector2(3, 3)
+texture = ExtResource("4_71v6k")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

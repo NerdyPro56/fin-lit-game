@@ -49,6 +49,8 @@ func _on_speed_pressed() -> void:
 	if canPurchase(upgradeIndex) and !fruitQ:
 		Global.health += 20
 		textbox.queue_text("Thanks! What is the sales tax rate for food and drink? (search for NJ sales tax) Answer correctly for 20 gold!")
+		$TestShopUI/Purchases/fruits.visible = false
+		$TestShopUI/Cost/fruits.visible = false
 		$LineEdit2.visible = true
 		$Button.visible = true
 		fruitQ = true

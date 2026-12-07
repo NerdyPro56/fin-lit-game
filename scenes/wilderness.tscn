@@ -2114,7 +2114,7 @@ position = Vector2(2.6922913, 23.076904)
 shape = SubResource("RectangleShape2D_lpdgy")
 
 [node name="player" parent="." unique_id=1711060599 instance=ExtResource("3_ky0pp")]
-position = Vector2(259, -878)
+position = Vector2(-269, -98)
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1469554108]
 color = Color(0.611396, 0.7612381, 0.6453018, 1)

@@ -2,7 +2,9 @@ extends AnimatedSprite2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	if Global.chest1:
+	if Global.chest1 and get_tree().current_scene.name == "chest":
+		play("default")
+	elif Global.chest2 and get_tree().current_scene.name == "wilderness":
 		play("default")
 	else:
 		play("d")
@@ -18,7 +20,7 @@ func _process(delta: float) -> void:
 
 
 func _on_area_2d_body_entered(body: CharacterBody2D) -> void:
-	if body.name == "player" and !Global.chest1:
+	if body.name == "player" and get_animation() == "d":
 		$ilikecats.visible = true
 
 

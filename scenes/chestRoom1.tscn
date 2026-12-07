@@ -242,7 +242,7 @@ sources/4 = SubResource("TileSetAtlasSource_222u8")
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1okh6"]
 size = Vector2(265, 20)
 
-[node name="Node2D" type="Node2D" unique_id=410882821]
+[node name="chest" type="Node2D" unique_id=410882821]
 script = ExtResource("1_moslt")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=2135812790]

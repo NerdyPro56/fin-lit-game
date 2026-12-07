@@ -54,6 +54,11 @@ func _ready() -> void:
 	if get_tree().current_scene.name == "wilderness":
 		print("wilderness")
 		$PointLight2D.visible = false
+	if get_tree().current_scene.name == "final":
+		rightLim = 510
+		leftLim = -256
+		topLim = -170
+		botLim = 189
 	else:
 		$PointLight2D.scale.x = 0.25
 		$PointLight2D.scale.y = 0.25
@@ -68,6 +73,8 @@ func _physics_process(delta: float) -> void:
 		else:
 			Global.money = 0
 		get_tree().reload_current_scene()
+	else:
+		$CanvasLayer/Label.text = "Health: " + str(currentHealth)
 	# reset velocity each frame
 	if !cutscene:
 		if knockback_timer > 0:

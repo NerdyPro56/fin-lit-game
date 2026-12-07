@@ -883,7 +883,7 @@ position = Vector2(-50, 14.25)
 shape = SubResource("RectangleShape2D_h4rtj")
 
 [node name="Area2D2" parent="." unique_id=2142333574 instance=ExtResource("8_qyyu3")]
-position = Vector2(756, -478)
+position = Vector2(763, -443)
 
 [node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1018762575]
 
